@@ -1,0 +1,5 @@
+[alias]
+xtest = "test --workspace"
+xcheck = "check --workspace --all-targets"
+xfmt = "fmt --all"
+xlint = "clippy --workspace --all-targets -- -D warnings -D clippy::unwrap_used"

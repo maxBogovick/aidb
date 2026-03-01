@@ -1,0 +1,11 @@
+[package]
+name = "cdb-index"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+cdb-domain = { path = "../cdb-domain" }
+parking_lot.workspace = true
+thiserror.workspace = true

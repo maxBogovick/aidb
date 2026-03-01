@@ -1,0 +1,15 @@
+[package]
+name = "cdb-app"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+cdb-domain = { path = "../cdb-domain" }
+cdb-storage = { path = "../cdb-storage" }
+cdb-index = { path = "../cdb-index" }
+cdb-query = { path = "../cdb-query" }
+tracing.workspace = true
+tracing-subscriber.workspace = true
+serde_json.workspace = true

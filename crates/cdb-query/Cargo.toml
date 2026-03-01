@@ -1,0 +1,15 @@
+[package]
+name = "cdb-query"
+version.workspace = true
+edition.workspace = true
+license.workspace = true
+authors.workspace = true
+
+[dependencies]
+cdb-domain = { path = "../cdb-domain" }
+cdb-storage = { path = "../cdb-storage" }
+cdb-index = { path = "../cdb-index" }
+thiserror.workspace = true
+smallvec.workspace = true
+serde.workspace = true
+serde_json.workspace = true
